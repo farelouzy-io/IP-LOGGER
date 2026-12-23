@@ -2,7 +2,7 @@ FARELOUZY IP LOGGER
 
 Lightweight IP Connection Logger — Python & Flask
 
-FARELOUZY IP LOGGER is a lightweight web-based connection logging tool built with Python and Flask. It is designed for authorized network testing, web server experiments, and understanding how client connections appear to a server.
+IP LOGGER is a lightweight web-based connection logging tool built with Python and Flask. It is designed for authorized network testing, web server experiments, and understanding how client connections appear to a server.
 
 Features
 
